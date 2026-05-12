@@ -1,0 +1,6 @@
+{
+  "article_max_len": 400,
+  "summary_max_len": 80,
+  "embedding_dim": 300,
+  "latent_dim": 256
+}
